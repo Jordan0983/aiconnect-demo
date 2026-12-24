@@ -18,7 +18,7 @@ All of this runs offline in CI.
 
 ## What I have not checked
 
-The live chat. It needs a site key from a TensorPass account and a visitor with AI Wallet and a connected AI account. Until I run it, I cannot say how the model phrases answers or whether it respects the system prompt on every question.
+I tried the live chat by hand with three questions (open-source work, Salesforce, gaps). It called the right tools and answered from them. I have not replayed a larger question set, so I cannot say how it behaves on unusual questions. The first Salesforce answer was a bare "No.", which is accurate but curt, so I changed the system prompt to ask for full sentences.
 
 ## How I would measure it once live
 

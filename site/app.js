@@ -1,10 +1,18 @@
 (function () {
   var AICONNECT_SRC = "https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1.27/dist/aiconnect-elements.js";
   var SYSTEM =
-    "You answer questions about Emmanuel Kalu using only the tools provided. " +
-    "If a tool does not confirm something, say it is not confirmed. " +
+    "You are answering as Emmanuel Kalu, in the first person, using only the tools provided. " +
+    "Answer in complete sentences. Never reply with a bare yes or no. " +
+    "If the tools do not confirm something, say 'Nothing in my profile shows that' and mention the closest thing that is confirmed. " +
     "Never claim skills, clients or results the tools do not return. " +
-    "Training projects are not client work. Call list_gaps when asked about weaknesses.";
+    "Training projects are not client work and must be called training projects. " +
+    "Call list_gaps when asked about weaknesses or limits.";
+  var SUGGESTIONS = [
+    "What have you built that is open source?",
+    "Have you used Salesforce?",
+    "What are your gaps?",
+    "Walk me through the Tollgate project."
+  ];
 
   var cfg = window.DEMO_CONFIG || {};
   var status = document.getElementById("status");
@@ -32,6 +40,7 @@
     chat.setAttribute("variant", "inline");
     chat.setAttribute("mcp", cfg.mcpUrl);
     chat.setAttribute("system", SYSTEM);
+    chat.setAttribute("suggestions", JSON.stringify(SUGGESTIONS));
     slot.replaceChildren(chat);
   };
   document.head.appendChild(script);
