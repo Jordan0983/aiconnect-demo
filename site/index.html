@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ask about Emmanuel Kalu</title>
+  <meta name="description" content="A chat that answers questions about Emmanuel Kalu, built on TensorPass AI Connect with a small MCP server.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <p class="kicker">Demo built on TensorPass AI Connect</p>
+    <h1>Ask about Emmanuel Kalu</h1>
+    <p class="lede">The chat below calls a small MCP server that holds only facts I can back up. It will tell you what I have done, and it will also tell you what I have not.</p>
+
+    <section id="chat-slot" aria-label="Chat">
+      <p id="status" class="status" role="status">Loading the chat…</p>
+    </section>
+
+    <section class="try">
+      <h2>Questions worth asking</h2>
+      <ul>
+        <li>What have you built that is open source?</li>
+        <li>Have you used Salesforce?</li>
+        <li>What are your gaps?</li>
+        <li>Walk me through the Tollgate project.</li>
+      </ul>
+    </section>
+
+    <section class="how">
+      <h2>How it fits together</h2>
+      <p>The page loads the AI Connect web component. When you ask something, the component calls the MCP server's tools, and the model answers from what they return. The server runs statelessly and answers only to the origins I list.</p>
+      <p><a href="https://github.com/Jordan0983/aiconnect-demo">Source on GitHub</a> · <a href="https://github.com/tensorpass/aiconnect">AI Connect</a></p>
+    </section>
+  </main>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+:root {
+  --bg: #f6f1e7;
+  --ink: #1d2a24;
+  --muted: #5a665f;
+  --accent: #b4491f;
+  --line: #d9cfba;
+  --card: #fffdf8;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #14201a; --ink: #efe8d8; --muted: #a3b0a7; --accent: #e8895a; --line: #2c3d34; --card: #1a2a22; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 1rem/1.6 "Inter", system-ui, sans-serif;
+}
+main { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
+.kicker { color: var(--accent); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; font-size: .8rem; margin: 0 0 .5rem; }
+h1 { font: 800 clamp(2rem, 8vw, 3.2rem)/1.05 "Fraunces", Georgia, serif; margin: 0 0 1rem; }
+h2 { font: 600 1.3rem/1.2 "Fraunces", Georgia, serif; margin: 2.5rem 0 .75rem; }
+.lede { font-size: 1.1rem; color: var(--muted); margin: 0 0 2rem; }
+#chat-slot { border: 1px solid var(--line); background: var(--card); border-radius: 12px; padding: 1rem; min-height: 22rem; }
+.status { color: var(--muted); margin: 0; }
+.status.error { color: var(--accent); }
+ul { padding-left: 1.2rem; }
+li { margin: .3rem 0; }
+a { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }

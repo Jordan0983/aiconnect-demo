@@ -1,0 +1,26 @@
+{
+  "name": "aiconnect-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A portfolio chat built on TensorPass AI Connect, backed by a small MCP server",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "tsx server/src/index.ts",
+    "dev": "tsx watch server/src/index.ts",
+    "test": "node --import tsx --test server/test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "express": "^4.21.2",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": { "node": ">=20" }
+}

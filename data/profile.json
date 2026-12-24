@@ -1,0 +1,118 @@
+{
+  "name": "Emmanuel Kalu",
+  "brand": "Jordon Bow",
+  "headline": "AI automation and full-stack developer",
+  "location": "Nigeria (WAT, UTC+1)",
+  "availability": "Open to full-time, part-time and freelance or contract work",
+  "freelance_since": "2023-01",
+  "education": "Final-year B.Sc. Biochemistry (not yet awarded). AI & Automation certificate from TSA Academy (4-month programme, certified 08/2026).",
+  "links": {
+    "portfolio": "https://emmykay.netlify.app",
+    "github": "https://github.com/Jordan0983",
+    "email": "emmykay4567@gmail.com"
+  },
+  "projects": [
+    {
+      "id": "job-scoring-agent",
+      "name": "LLM job-scoring agent",
+      "kind": "client-or-freelance",
+      "summary": "Scores incoming jobs with rules first and an LLM second. Eight versions were tested against each other.",
+      "results": ["75% accuracy on the test set I used", "Review time down 60%"],
+      "stack": ["Gumloop", "Make.com", "LLM API"],
+      "proof": "Described in the resume and portfolio. No public repository."
+    },
+    {
+      "id": "discord-onboarding-bot",
+      "name": "Discord onboarding bot",
+      "kind": "client-or-freelance",
+      "summary": "Onboarding bot built for a client community.",
+      "results": ["Activation up 25% across 135 members"],
+      "stack": ["Discord", "Render"],
+      "proof": "Client work. No public repository."
+    },
+    {
+      "id": "nine-automations",
+      "name": "Nine automations in production",
+      "kind": "client-or-freelance",
+      "summary": "Nine automations running for clients, each with regression checks for invalid inputs, missing fields, API failures and empty responses.",
+      "results": [],
+      "stack": ["n8n", "Make.com", "Python", "JavaScript"],
+      "proof": "Client work. No public repository."
+    },
+    {
+      "id": "alert-pipeline",
+      "name": "n8n alert pipeline",
+      "kind": "client-or-freelance",
+      "summary": "Polls a live API and posts alerts to Discord by webhook.",
+      "results": ["Alerts arrive in under 5 minutes"],
+      "stack": ["n8n", "Discord webhooks"],
+      "proof": "Described in a handoff document."
+    },
+    {
+      "id": "research-to-publishing",
+      "name": "Scheduled research-to-publishing workflow",
+      "kind": "client-or-freelance",
+      "summary": "A scheduled n8n workflow that takes research through to publishing.",
+      "results": ["About 18 hours a week of manual work removed"],
+      "stack": ["n8n"],
+      "proof": "Client work. No public repository."
+    },
+    {
+      "id": "tollgate",
+      "name": "Tollgate",
+      "kind": "open-source",
+      "summary": "Spend controls for AI agents: per-wallet daily caps, per-agent budgets and a token-protected owner dashboard.",
+      "results": ["8 offline tests with mocks", "CI on GitHub Actions"],
+      "stack": ["TypeScript", "Express", "Docker", "GitHub Actions"],
+      "proof": "https://github.com/Jordan0983/tollgate (MIT)"
+    },
+    {
+      "id": "portfolio-tests",
+      "name": "portfolio-tests",
+      "kind": "open-source",
+      "summary": "Playwright end-to-end tests for my portfolio site, run on every push.",
+      "results": ["8 Playwright tests passing in GitHub Actions"],
+      "stack": ["Playwright", "GitHub Actions"],
+      "proof": "https://github.com/Jordan0983/portfolio-tests"
+    },
+    {
+      "id": "aiconnect-demo",
+      "name": "aiconnect-demo (this project)",
+      "kind": "open-source",
+      "summary": "A small MCP server that answers questions about me, wired into a TensorPass AI Connect chat. It is my first MCP server.",
+      "results": [],
+      "stack": ["TypeScript", "MCP SDK", "Express", "AI Connect web component"],
+      "proof": "https://github.com/Jordan0983/aiconnect-demo"
+    }
+  ],
+  "training_projects": [
+    "Voice agent, RAG chatbot and OAuth sign-in, all built during the TSA Academy programme. These are training projects. I have no public proof of them and I have not run them for clients."
+  ],
+  "skills": {
+    "languages": ["Python", "TypeScript", "JavaScript", "SQL"],
+    "data": ["PostgreSQL", "Supabase", "Airtable (used before)"],
+    "web": ["React", "Next.js"],
+    "automation": ["n8n", "Make.com", "Gumloop", "Discord bots", "webhooks"],
+    "tooling": ["Claude Code", "Replit", "GitHub Actions", "Playwright", "Docker"]
+  },
+  "gaps": [
+    "This is my first MCP server. I have not run MCP in production.",
+    "I have not used AI Connect with a paying customer, and I have not delivered a Shopify or WordPress integration.",
+    "I have no cloud certification and little AWS, GCP or Azure experience.",
+    "I have not trained or fine-tuned models.",
+    "I do not hold a degree yet. The B.Sc. is not awarded.",
+    "I work from a phone, without a laptop, so I build and test through remote tools and CI."
+  ],
+  "experience": [
+    {
+      "role": "Freelance AI automation and full-stack developer",
+      "period": "2023-01 to present",
+      "notes": "Automations, Discord bots and small web builds for clients. One delivery ran the full cycle: cold pitch, scope negotiation and a split payment."
+    },
+    {
+      "role": "Community and Collaboration Manager",
+      "period": "2021 to 2023",
+      "notes": "Community of about 1,500 members with a 35-minute average reply time."
+    }
+  ]
+}

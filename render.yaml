@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: aiconnect-demo-mcp
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: ALLOWED_ORIGINS
+        sync: false   # set to your Netlify URL, e.g. https://your-site.netlify.app
