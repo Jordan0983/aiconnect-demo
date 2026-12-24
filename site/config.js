@@ -2,6 +2,6 @@
 // it only works on the domain it was created for.
 // Create one with `npx @tensorpass/aiconnect site-key <your-domain>` or at plan.tensorpass.app/sites.
 window.DEMO_CONFIG = {
-  siteKey: "tpk_replace_me",
+  siteKey: "tpk_tFbpGPcrKQSC_Q0B5V0HjID7",
   mcpUrl: "http://localhost:8787/mcp",
 };
