@@ -18,7 +18,7 @@ All of this runs offline in CI.
 
 ## What I have not checked
 
-I tried the live chat by hand with three questions (open-source work, Salesforce, gaps). It called the right tools and answered from them. I have not replayed a larger question set, so I cannot say how it behaves on unusual questions. The first Salesforce answer was a bare "No.", which is accurate but curt, so I changed the system prompt to ask for full sentences.
+I tried the live chat by hand, as a visitor with no wallet, with three questions (open-source work, Salesforce, gaps). It called the right tools and answered from them. I have not tested the AI Wallet path, so I cannot say how it behaves for a visitor with a connected AI account or after the free answers run out. I also have not replayed a larger question set, so I cannot say how it handles unusual questions. The first Salesforce answer was a bare "No.", which is accurate but curt, so I changed the system prompt to ask for full sentences.
 
 ## How I would measure it once live
 
@@ -32,7 +32,7 @@ No numbers exist yet, so none are claimed here. Once the chat is live I would re
 
 - Add the approval rules AI Connect offers if a tool ever changes data. These tools only read, so I left them out.
 - Move from a JSON file to a small database only if the profile grows past what one file can hold.
-- Test with a real wallet before calling it done, not after.
+- Test the AI Wallet path as well as the free-answer path. I only did the free-answer path.
 
 ## Applying this to a customer site
 

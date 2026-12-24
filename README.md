@@ -12,7 +12,8 @@ I built it to learn the AI Connect integration path end to end: web component, s
 | CORS: 204 preflight, 403 for unknown origins, exposed and allowed headers | Tested offline |
 | Argument validation and honest "no match" answers | Tested offline |
 | Page loads without a key and shows a clear message | Checked in a headless browser |
-| Live AI answers through the AI Connect component | Tried by hand on the deployed site on 24 Dec 2026 with three questions: the model called `search_skills`, `list_gaps` and `list_projects` and answered from their results. Three questions is a spot check, not a test suite. |
+| Live chat as a visitor with no wallet (free answers) | Tried by hand on the deployed site on 24 Dec 2026 with three questions. The model called `search_skills`, `list_gaps` and `list_projects` and answered from their results. Three questions is a spot check, not a test suite. |
+| Live chat through AI Wallet with a connected AI account | **Not tested.** Free answers are capped per visitor, so heavier use needs a wallet. I have not tried that path yet. |
 
 ## Layout
 
