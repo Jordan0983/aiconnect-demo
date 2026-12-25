@@ -17,8 +17,15 @@
       "name": "LLM job-scoring agent",
       "kind": "client-or-freelance",
       "summary": "Scores incoming jobs with rules first and an LLM second. Eight versions were tested against each other.",
-      "results": ["75% accuracy on the test set I used", "Review time down 60%"],
-      "stack": ["Gumloop", "Make.com", "LLM API"],
+      "results": [
+        "75% accuracy on the test set I used",
+        "Review time down 60%"
+      ],
+      "stack": [
+        "Gumloop",
+        "Make.com",
+        "LLM API"
+      ],
       "proof": "Described in the resume and portfolio. No public repository."
     },
     {
@@ -26,8 +33,13 @@
       "name": "Discord onboarding bot",
       "kind": "client-or-freelance",
       "summary": "Onboarding bot built for a client community.",
-      "results": ["Activation up 25% across 135 members"],
-      "stack": ["Discord", "Render"],
+      "results": [
+        "Activation up 25% across 135 members"
+      ],
+      "stack": [
+        "Discord",
+        "Render"
+      ],
       "proof": "Client work. No public repository."
     },
     {
@@ -36,7 +48,12 @@
       "kind": "client-or-freelance",
       "summary": "Nine automations running for clients, each with regression checks for invalid inputs, missing fields, API failures and empty responses.",
       "results": [],
-      "stack": ["n8n", "Make.com", "Python", "JavaScript"],
+      "stack": [
+        "n8n",
+        "Make.com",
+        "Python",
+        "JavaScript"
+      ],
       "proof": "Client work. No public repository."
     },
     {
@@ -44,8 +61,13 @@
       "name": "n8n alert pipeline",
       "kind": "client-or-freelance",
       "summary": "Polls a live API and posts alerts to Discord by webhook.",
-      "results": ["Alerts arrive in under 5 minutes"],
-      "stack": ["n8n", "Discord webhooks"],
+      "results": [
+        "Alerts arrive in under 5 minutes"
+      ],
+      "stack": [
+        "n8n",
+        "Discord webhooks"
+      ],
       "proof": "Described in a handoff document."
     },
     {
@@ -53,8 +75,12 @@
       "name": "Scheduled research-to-publishing workflow",
       "kind": "client-or-freelance",
       "summary": "A scheduled n8n workflow that takes research through to publishing.",
-      "results": ["About 18 hours a week of manual work removed"],
-      "stack": ["n8n"],
+      "results": [
+        "About 18 hours a week of manual work removed"
+      ],
+      "stack": [
+        "n8n"
+      ],
       "proof": "Client work. No public repository."
     },
     {
@@ -62,8 +88,16 @@
       "name": "Tollgate",
       "kind": "open-source",
       "summary": "Spend controls for AI agents: per-wallet daily caps, per-agent budgets and a token-protected owner dashboard.",
-      "results": ["8 offline tests with mocks", "CI on GitHub Actions"],
-      "stack": ["TypeScript", "Express", "Docker", "GitHub Actions"],
+      "results": [
+        "8 offline tests with mocks",
+        "CI on GitHub Actions"
+      ],
+      "stack": [
+        "TypeScript",
+        "Express",
+        "Docker",
+        "GitHub Actions"
+      ],
       "proof": "https://github.com/Jordan0983/tollgate (MIT)"
     },
     {
@@ -71,8 +105,13 @@
       "name": "portfolio-tests",
       "kind": "open-source",
       "summary": "Playwright end-to-end tests for my portfolio site, run on every push.",
-      "results": ["8 Playwright tests passing in GitHub Actions"],
-      "stack": ["Playwright", "GitHub Actions"],
+      "results": [
+        "8 Playwright tests passing in GitHub Actions"
+      ],
+      "stack": [
+        "Playwright",
+        "GitHub Actions"
+      ],
       "proof": "https://github.com/Jordan0983/portfolio-tests"
     },
     {
@@ -81,7 +120,12 @@
       "kind": "open-source",
       "summary": "A small MCP server that answers questions about me, wired into a TensorPass AI Connect chat. It is my first MCP server.",
       "results": [],
-      "stack": ["TypeScript", "MCP SDK", "Express", "AI Connect web component"],
+      "stack": [
+        "TypeScript",
+        "MCP SDK",
+        "Express",
+        "AI Connect web component"
+      ],
       "proof": "https://github.com/Jordan0983/aiconnect-demo"
     }
   ],
@@ -89,19 +133,42 @@
     "Voice agent, RAG chatbot and OAuth sign-in, all built during the TSA Academy programme. These are training projects. I have no public proof of them and I have not run them for clients."
   ],
   "skills": {
-    "languages": ["Python", "TypeScript", "JavaScript", "SQL"],
-    "data": ["PostgreSQL", "Supabase", "Airtable (used before)"],
-    "web": ["React", "Next.js"],
-    "automation": ["n8n", "Make.com", "Gumloop", "Discord bots", "webhooks"],
-    "tooling": ["Claude Code", "Replit", "GitHub Actions", "Playwright", "Docker"]
+    "languages": [
+      "Python",
+      "TypeScript",
+      "JavaScript",
+      "SQL"
+    ],
+    "data": [
+      "PostgreSQL",
+      "Supabase",
+      "Airtable (used before)"
+    ],
+    "web": [
+      "React",
+      "Next.js"
+    ],
+    "automation": [
+      "n8n",
+      "Make.com",
+      "Gumloop",
+      "Discord bots",
+      "webhooks"
+    ],
+    "tooling": [
+      "Claude Code",
+      "Replit",
+      "GitHub Actions",
+      "Playwright",
+      "Docker"
+    ]
   },
   "gaps": [
     "This is my first MCP server. I have not run MCP in production.",
     "I have not used AI Connect with a paying customer, and I have not delivered a Shopify or WordPress integration.",
     "I have no cloud certification and little AWS, GCP or Azure experience.",
     "I have not trained or fine-tuned models.",
-    "I do not hold a degree yet. The B.Sc. is not awarded.",
-    "I work from a phone, without a laptop, so I build and test through remote tools and CI."
+    "I do not hold a degree yet. The B.Sc. is not awarded."
   ],
   "experience": [
     {
