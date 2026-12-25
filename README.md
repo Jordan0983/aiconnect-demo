@@ -15,6 +15,24 @@ I built it to learn the AI Connect integration path end to end: web component, s
 | Live chat as a visitor with no wallet (free answers) | Tried by hand on the deployed site on 24 Dec 2026 with three questions. The model called `search_skills`, `list_gaps` and `list_projects` and answered from their results. Three questions is a spot check, not a test suite. |
 | Live chat through AI Wallet with a connected AI account | **Not tested.** TensorPass caps free answers (3 per 24 hours per site, per their README), so heavier use needs a wallet. I have not tried that path yet. |
 
+## What it looks like
+
+Screenshots from the deployed site on 24 and 25 Dec 2026, taken on a phone. The tool names in the chat ("search_skills", "list_gaps", "list_projects") show the model calling my MCP server before it answers.
+
+![Salesforce and gaps](docs/screenshots/01-salesforce-and-gaps.png)
+![Open-source projects](docs/screenshots/02-open-source-projects.png)
+![Training projects are labelled as training projects](docs/screenshots/03-training-projects-labelled.png)
+
+The first Salesforce answer was a bare "No." I changed the system prompt afterwards to ask for full sentences, and I have not yet re-captured that answer because my free answers ran out.
+
+### Free-answer limit
+
+TensorPass limits free answers. After mine ran out for the week the chat showed a plan prompt instead of an answer, so a visitor can hit the same wall:
+
+![Free answers used up](docs/screenshots/04-free-answer-limit.png)
+
+I did not choose a plan. The screenshots above show what the chat does when it answers.
+
 ## Layout
 
 ```
