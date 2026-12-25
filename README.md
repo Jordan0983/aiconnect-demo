@@ -64,7 +64,7 @@ A site key (`tpk_`) is public by design and only works on the domain it was crea
 
 ## Case study
 
-See [docs/CASE_STUDY.md](docs/CASE_STUDY.md).
+See [docs/CASE_STUDY.md](docs/CASE_STUDY.md). A worked audit and scope example for my own portfolio is in [docs/AUDIT_EXAMPLE.md](docs/AUDIT_EXAMPLE.md), and a blank version is in [docs/SCOPING_TEMPLATE.md](docs/SCOPING_TEMPLATE.md).
 
 ## Licence
 
